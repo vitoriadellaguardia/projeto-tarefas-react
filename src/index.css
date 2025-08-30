@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+/* Dark mode styles */
+.dark {
+  color-scheme: dark;
+}
+
+.dark body {
+  background-color: #000000;
+  color: #9ca3af;
+}
+
+/* Custom dark mode utilities */
+.dark .bg-white {
+  background-color: #1a1a1a !important;
+}
+
+.dark .bg-gray-100 {
+  background-color: #000000 !important;
+}
+
+.dark .bg-gray-700 {
+  background-color: #2a2a2a !important;
+}
+
+.dark .text-gray-900 {
+  color: #d1d5db !important;
+}
+
+.dark .text-gray-600 {
+  color: #9ca3af !important;
+}
+
+.dark .text-gray-500 {
+  color: #6b7280 !important;
+}
+
+.dark .text-white {
+  color: #d1d5db !important;
+}
+
+.dark .border-gray-200 {
+  border-color: #2a2a2a !important;
+}
+
+.dark .border-gray-700 {
+  border-color: #2a2a2a !important;
+}
+
+.dark .hover\:bg-gray-200:hover {
+  background-color: #2a2a2a !important;
+}
+
+.dark .hover\:bg-gray-700:hover {
+  background-color: #3a3a3a !important;
+}
+
+/* Green elements for dark mode */
+.dark .sun-icon {
+  color: #10b981 !important;
+}
+
+.dark .nova-tarefa-btn {
+  background-color: #10b981 !important;
+  color: #ffffff !important;
+}
+
+.dark .nova-tarefa-btn:hover {
+  background-color: #059669 !important;
+}
